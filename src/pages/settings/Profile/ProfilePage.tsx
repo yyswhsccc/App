@@ -43,6 +43,7 @@ import type {Route} from '@src/ROUTES';
 import type SCREENS from '@src/SCREENS';
 import INPUT_IDS from '@src/types/form/PersonalDetailsForm';
 import {isEmptyObject} from '@src/types/utils/EmptyObject';
+import AgentAIPromptSection from './AgentAIPromptSection';
 
 function ProfilePage() {
     const theme = useTheme();
@@ -306,6 +307,7 @@ function ProfilePage() {
                                 )}
                             </Section>
                         )}
+                        {isAgentAccount && <AgentAIPromptSection accountID={accountID} />}
                     </View>
                 </MenuItemGroup>
             </ScrollView>
